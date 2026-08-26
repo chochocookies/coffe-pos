@@ -1,0 +1,43 @@
+===============================================
+ COFFEEPOS - SETUP NOTES
+===============================================
+
+DOWNLOAD LIBRARY YANG DIBUTUHKAN (Project Properties > Libraries > Add JAR/Folder,
+atau lewat dialog "Resolve Project Problems" > Resolve... > Create... > beri nama
+PERSIS seperti di bawah):
+
+1. MySQL Connector/J 5.1.49  (WAJIB - untuk konek ke database)
+   URL: https://dev.mysql.com/downloads/connector/j/5.1.html
+   File: mysql-connector-java-5.1.49.jar
+   Nama library di NetBeans: mysql-connector
+   Taruh di: lib/
+
+2. FlatLaf 3.x  (WAJIB - tema tampilan, tanpa ini project tidak akan compile)
+   URL: https://www.formdev.com/flatlaf/  (atau cari "flatlaf" di Maven Central)
+   File: flatlaf-3.5.jar (atau versi terbaru)
+   Nama library di NetBeans: flatlaf
+   Taruh di: lib/
+
+3. OpenPDF 1.x  (WAJIB - untuk cetak Laporan ke PDF, menggantikan JasperReports)
+   URL: https://github.com/LibrePDF/OpenPDF  (atau cari "openpdf" di Maven Central)
+   File: openpdf-1.3.x.jar
+   Nama library di NetBeans: openpdf
+   Taruh di: lib/
+
+CATATAN: jBCrypt TIDAK dibutuhkan lagi. PasswordHelper sudah pakai hashing
+SHA-256 + salt murni bawaan JDK (java.security.MessageDigest), bukan jBCrypt.
+Referensi library jbcrypt sudah dihapus dari project.properties.
+
+CATATAN: JasperReports TIDAK dipakai lagi (per keputusan pindah ke OpenPDF).
+File report/templates/*.jrxml dan ReportService/ReportController/ReportConnection
+sudah dihapus dari project -- laporan sekarang dibangun langsung dari kode lewat
+report/PdfReportUtil.java + dao/ReportDao.java.
+
+DOWNLOAD ICON TABLER:
+   Sudah TIDAK diperlukan lagi. Semua icon di aplikasi sekarang digambar
+   langsung lewat kode (coffeepos.component.IconPainter, murni Graphics2D,
+   tanpa file gambar) supaya bentuknya konsisten dan tidak tergantung
+   kualitas aset dari luar. Folder assets/icon/ (PNG lama) tidak lagi
+   dipakai di mana pun -- aman diabaikan atau dihapus.
+
+===============================================

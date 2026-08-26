@@ -1,0 +1,30 @@
+CoffeePOS - Complete Release
+
+Included stages:
+1. Splash Screen
+2. Login
+3. Register
+4. Forgot Password
+5. Dashboard
+6. Master Data
+7. Transaksi
+8. JasperReports
+9. Setting
+
+Setup:
+- Open CoffeePOS in Apache NetBeans 8.2.
+- Use Java SE 8.
+- Add MySQL Connector/J to Libraries.
+- Add JasperReports libraries if reports are used at runtime.
+- Import sql/coffee_pos.sql, sql/tahap7_transaksi.sql, and sql/tahap9_setting.sql.
+- Configure database credentials in src/coffeepos/config/DatabaseConnection.java.
+- Do not manually edit initComponents().
+
+Latest compile fixes included:
+- LaporanPendapatanForm class/file name corrected.
+- Dashboard cards layout variable collision corrected.
+- OrderForm field helper corrected.
+- ReportService uses runtime JasperReports loading so the base project compiles without Jasper JARs.
+
+Design View note:
+The previous audit found several .form metadata files that should be reconstructed or re-saved through NetBeans GUI Builder before visual editing. SettingForm.form was malformed in the audit and should be opened/re-saved through Matisse.

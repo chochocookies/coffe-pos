@@ -1,0 +1,2 @@
+package coffeepos.view.master;
+public class ProdukForm extends MasterCrudPanel { public ProdukForm(){super("Produk","coffee","produk",new String[]{"kode_produk","nama_produk","kategori_id","harga","stok","satuan"},new String[]{"Kode Produk","Nama Produk","Kategori ID","Harga","Stok","Satuan"});} public static void main(String[] a){coffeepos.utils.PanelTestHarness.show(new ProdukForm(),"Produk");} }

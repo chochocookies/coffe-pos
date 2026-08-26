@@ -1,0 +1,3 @@
+package coffeepos.entity;
+import java.math.BigDecimal;
+public class OrderDetail { private int id,orderId,produkId,qty; private BigDecimal harga=BigDecimal.ZERO,subtotal=BigDecimal.ZERO; public int getId(){return id;} public void setId(int v){id=v;} public int getOrderId(){return orderId;} public void setOrderId(int v){orderId=v;} public int getProdukId(){return produkId;} public void setProdukId(int v){produkId=v;} public int getQty(){return qty;} public void setQty(int v){qty=v;} public BigDecimal getHarga(){return harga;} public void setHarga(BigDecimal v){harga=v;} public BigDecimal getSubtotal(){return subtotal;} public void setSubtotal(BigDecimal v){subtotal=v;} }

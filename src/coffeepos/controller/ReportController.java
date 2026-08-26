@@ -1,0 +1,3 @@
+package coffeepos.controller;
+import coffeepos.report.ReportService; import java.sql.Date; import java.util.HashMap; import java.util.Map;
+public class ReportController { private final ReportService service=new ReportService(); public void open(String template,String title) throws Exception {Map<String,Object> p=new HashMap<>();p.put("REPORT_TITLE",title);service.print(template,p);} public void openSales(String template,String title,Date from,Date to) throws Exception {Map<String,Object> p=new HashMap<>();p.put("REPORT_TITLE",title);p.put("DATE_FROM",from);p.put("DATE_TO",to);service.print(template,p);} }

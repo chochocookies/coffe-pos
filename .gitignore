@@ -1,0 +1,13 @@
+/build/
+/dist/
+/nbproject/private/
+nbbuild/
+nbdist/
+nb-configuration.xml
+.nb-gradle/
+*.class
+*.jar
+*.war
+*.ear
+.DS_Store
+Thumbs.db
